@@ -11,10 +11,18 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@fastify/cors": "^11.1.0",
     "@fastify/static": "^8.3.0",
+    "bad-words": "^4.0.0",
+    "content-checker": "^1.1.3",
+    "dotenv": "^17.2.3",
     "fastify": "^5.6.2",
     "fs": "^0.0.1-security",
+    "glin-profanity": "^2.3.8",
+    "node-fetch": "^3.3.2",
     "openai": "^6.9.1",
-    "path": "^0.12.7"
+    "openredaction": "^1.0.0",
+    "path": "^0.12.7",
+    "sensitive-word-tool": "^1.1.10"
   }
 }
